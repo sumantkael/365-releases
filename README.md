@@ -23,7 +23,7 @@ All official release binaries, installers, and APKs are hosted directly in this 
 | :--- | :--- | :--- | :--- | :--- |
 | **Windows 10 / 11** | **Setup Wizard (Recommended)** | `365-Setup-1.4.0.exe` | 64-bit | [**Download (.exe)**](../../releases/download/v1.4.0/365-Setup-1.4.0.exe) |
 | **Windows 10 / 11** | **Standalone Portable** | `Day.exe` | 64-bit | [**Download (.exe)**](../../releases/download/v1.4.0/Day.exe) |
-| **Android** | **Universal APK** | `365-Android-v1.0.apk` | ARM64 / universal | [**Download (.apk)**](../../releases/download/v1.4.0/365-Android-v1.0.apk) |
+| **Android** | **Universal APK** | `365-Android-v1.1.apk` | ARM64 / universal | [**Download (.apk)**](../../releases/download/android-v1.1/365-Android-v1.1.apk) |
 
 > [!NOTE]  
 > 365 is completely free. No subscription, no telemetry, no account required.
@@ -67,7 +67,7 @@ All official release binaries, installers, and APKs are hosted directly in this 
 5. Done! Your desktop wallpaper will now automatically update every midnight and whenever you power on your computer.
 
 ### Android
-1. Download **`365-Android-v1.0.apk`**.
+1. Download **`365-Android-v1.1.apk`**.
 2. Tap the downloaded file and allow installation from unknown sources if prompted.
 3. Open the app to configure your daily wallpaper schedule.
 
